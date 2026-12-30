@@ -46,7 +46,7 @@
 }
 
 /* One column once three links no longer fit in a row, so every line still meets its links. */
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait) {
 	.projects {
 		flex-direction: column;
 	}
@@ -66,6 +66,17 @@
 	transition:
 		transform 140ms ease,
 		background 140ms ease;
+}
+
+/* A small phone held sideways is too short for a column, so the row gets tighter instead. */
+@media (max-width: 640px) and (orientation: landscape) {
+	.projects {
+		gap: 0.5rem;
+	}
+
+	.project-link {
+		padding-inline: 0.75rem;
+	}
 }
 
 .project-link__name {
