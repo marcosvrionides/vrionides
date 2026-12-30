@@ -10,6 +10,10 @@ test('renders the title and project links', () => {
     'href',
     'https://leaderboards.vrionides.com'
   );
+  expect(screen.getByRole('link', { name: /unpull/i })).toHaveAttribute(
+    'href',
+    'https://unpull.vrionides.com'
+  );
   expect(screen.getByRole('link', { name: /marcos/i })).toHaveAttribute(
     'href',
     'https://marcos.vrionides.com'
