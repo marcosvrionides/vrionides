@@ -45,6 +45,13 @@
 	flex-wrap: wrap;
 }
 
+/* One column once three links no longer fit in a row, so every line still meets its links. */
+@media (max-width: 640px) {
+	.projects {
+		flex-direction: column;
+	}
+}
+
 .project-link {
 	display: inline-flex;
 	flex-direction: column;
